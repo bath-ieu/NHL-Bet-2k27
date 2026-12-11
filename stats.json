@@ -2457,7 +2457,7 @@
   },
   "8482116": {
     "points": 39,
-    "gp": 33,
+    "gp": 34,
     "position": "C",
     "history": [
       {
@@ -2563,7 +2563,7 @@
       {
         "season": 20262027,
         "points": 39,
-        "gamesPlayed": 33
+        "gamesPlayed": 34
       }
     ]
   },
@@ -4795,14 +4795,14 @@
     ]
   },
   "FLA": {
-    "points": 39,
-    "gp": 31,
+    "points": 41,
+    "gp": 32,
     "position": "TEAM",
     "history": []
   },
   "MTL": {
-    "points": 35,
-    "gp": 32,
+    "points": 36,
+    "gp": 33,
     "position": "TEAM",
     "history": []
   },
