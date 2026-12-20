@@ -3916,8 +3916,8 @@
     ]
   },
   "8484873": {
-    "points": 32,
-    "gp": 32,
+    "points": 33,
+    "gp": 33,
     "position": "D",
     "history": [
       {
@@ -4032,14 +4032,14 @@
       },
       {
         "season": 20262027,
-        "points": 32,
-        "gamesPlayed": 32
+        "points": 33,
+        "gamesPlayed": 33
       }
     ]
   },
   "8482077": {
-    "points": 25,
-    "gp": 36,
+    "points": 26,
+    "gp": 37,
     "position": "L",
     "history": [
       {
@@ -4159,14 +4159,14 @@
       },
       {
         "season": 20262027,
-        "points": 25,
-        "gamesPlayed": 36
+        "points": 26,
+        "gamesPlayed": 37
       }
     ]
   },
   "8483516": {
     "points": 30,
-    "gp": 33,
+    "gp": 34,
     "position": "R",
     "history": [
       {
@@ -4267,7 +4267,7 @@
       {
         "season": 20262027,
         "points": 30,
-        "gamesPlayed": 33
+        "gamesPlayed": 34
       }
     ]
   },
@@ -4801,8 +4801,8 @@
     "history": []
   },
   "MTL": {
-    "points": 41,
-    "gp": 36,
+    "points": 43,
+    "gp": 37,
     "position": "TEAM",
     "history": []
   },
