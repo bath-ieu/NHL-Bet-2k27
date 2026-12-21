@@ -1,7 +1,7 @@
 {
   "8482671": {
-    "points": 23,
-    "gp": 35,
+    "points": 24,
+    "gp": 36,
     "position": "D",
     "history": [
       {
@@ -91,8 +91,8 @@
       },
       {
         "season": 20262027,
-        "points": 23,
-        "gamesPlayed": 35
+        "points": 24,
+        "gamesPlayed": 36
       }
     ]
   },
@@ -2569,7 +2569,7 @@
   },
   "8478550": {
     "points": 38,
-    "gp": 29,
+    "gp": 30,
     "position": "L",
     "history": [
       {
@@ -2700,7 +2700,7 @@
       {
         "season": 20262027,
         "points": 38,
-        "gamesPlayed": 29
+        "gamesPlayed": 30
       }
     ]
   },
